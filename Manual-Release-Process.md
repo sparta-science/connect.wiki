@@ -1,16 +1,18 @@
 ## Manual process 
 ### until we automate it to run on CI with tagged releases
 
+### Prepare Pre-Release 
 1. Increment version numbers in Info.plist
    * `CFBundleShortVersionString` to `1.1` as it will be visible to users
    * `CFBundleVersion` to `1.1.13` as it will be checked by updater
 2. Build on local machine
    * Compress into zip file
    * Rename file with version, such as `SpartaConnect1.1.zip`
-3. Create GitHub Release
+3. Create GitHub Pre-Release
    * Add release notes
    * Upload zip archive
 4. Add release to the `appcast.xml`
+   * Take current appcast from latest release.
    * add new `<item>`
    * add release notes
    * add `enclosure` tag
@@ -18,6 +20,13 @@
      2. set `sparkle:shortVersionString="1.1"`
      3. set `sparkle:version="1.1.13"`
      4. set `length` to the zip file size
+   * Upload updated `appcast.xml` to the Pre-Release
+
+### Test Pre-Release and Promote it to Release
+   1. Manually Test
+   2. Promoting Release will allow existing version to update
+
+### Test Update using automated UI Tests
 5. UpdateAppTest.swift
    * change expected `Version 1.1 (1.1.13)`
    * push changes to the GitHub
