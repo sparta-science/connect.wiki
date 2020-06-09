@@ -1,5 +1,7 @@
 # Decisions
 
+To be questioned, reviewed, experimented with alternatives
+
 ## Continuous Integration
 
 ### GitHub Actions
