@@ -2,6 +2,10 @@
 
 To be questioned, reviewed, experimented with alternatives
 
+## Tests
+* Unit test coverage at 100% of the code
+* Acceptance Tests coverage for 100% of features
+
 ## Continuous Integration
 
 ### GitHub Actions
@@ -28,6 +32,24 @@ To be questioned, reviewed, experimented with alternatives
    * fast to clone
    * no risk of loosing access to sources
    * sources allow debug into the library code
+
+## Targets
+   * Testable - framework for most of the code
+      * no dependencies
+   * UnitSpecs - BDD style spec for Testable
+      * fast
+      * stable
+      * 100% coverage
+      * no network access
+   * App - code that could not go to Testable
+      * third party dependent code
+   * AppSpecs - BDD style spec for App classes, loads main bundle as test host
+      * can access network for tiny downloads
+   * UITest - recordable XCUIApplication tests
+      * should pass within 10 minutes on CI
+      * can access network for large downloads
+      * scenario based, to avoid relaunching app for each test
+      * independently executable tests
 
 ## Configurations
 
