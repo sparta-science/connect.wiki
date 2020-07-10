@@ -43,7 +43,10 @@ To be questioned, reviewed, experimented with alternatives
       * no network access
    * App - code that could not go to Testable
       * third party dependent code
-   * AppSpecs - BDD style spec for App classes, loads main bundle as test host
+   * AppSpecs - BDD style spec for App target
+      * loads main bundle as test host
+      * test app configuration, dependencies
+      * basic tests for storyboard
       * can access network for tiny downloads
    * UITest - recordable XCUIApplication tests
       * should pass within 10 minutes on CI
