@@ -28,3 +28,15 @@ To be questioned, reviewed, experimented with alternatives
    * fast to clone
    * no risk of loosing access to sources
    * sources allow debug into the library code
+
+## Configurations
+
+### Release
+   * created by Archive, to skip `DEVELOPMENT_ASSET_PATHS = UnitSpecs`
+   * ignores Files with `Debug*` prefix
+### Debug
+   * created by Run, Test
+   * contains environments:
+       * staging
+       * local
+       * simulated
