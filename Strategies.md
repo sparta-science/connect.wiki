@@ -32,8 +32,8 @@ To be questioned, reviewed, experimented with alternatives
 ## Configurations
 
 ### Release
-   * created by Archive, to skip `DEVELOPMENT_ASSET_PATHS = UnitSpecs`
-   * ignores Files with `Debug*` prefix
+   * created by Archive, to skip `DEVELOPMENT_ASSET_PATHS = UnitSpecs`, see [project.pbxproj#L1361](https://github.com/sparta-science/connect/blob/346e67b4552b718dd6d437336aad38c2e01fb9ef/SpartaConnect.xcodeproj/project.pbxproj#L1361)
+   * ignores Files with `Debug*` prefix, see [project.pbxproj#L1429](https://github.com/sparta-science/connect/blob/346e67b4552b718dd6d437336aad38c2e01fb9ef/SpartaConnect.xcodeproj/project.pbxproj#L1429)
 ### Debug
    * created by Run, Test
    * contains environments:
