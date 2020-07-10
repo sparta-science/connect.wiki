@@ -1,0 +1,19 @@
+We start and stop vernal_falls using `launchctl`.
+
+Currently we use `load` and `unload` legacy commands. They always return 0 exit code regardless of errors.
+
+We want to use `bootstrap` and `bootout` commands that properly report errors.
+
+### Commands
+
+* `launchctl error <error code>` - shows description of error
+* `launchctl bootstrap gui/<userid> <path to plist file>` - start the service
+* `launchctl bootout gui/<userid> <path to plist file>` - stop the service
+
+userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
+
+#### Common errors
+* 37: Operation already in progress - e.g. starting service that is already running
+* 113: Could not find specified service - e.g. when stopping service that is not running
+* 3: No such process
+* 17: File exists - e.g. shows with stderr printing: `service already loaded`
