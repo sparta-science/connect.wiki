@@ -37,11 +37,17 @@ To be questioned, reviewed, experimented with alternatives
 * Non AppStore distribution
    * due to dynamically installing unsigned code
 * Model-View-Controller-Service
+   * most of code should go to Services
 * Storyboard based autolayout
+   * minimal view code
 * Protocol based Adapters for third party dependencies
+   * test libraries setup
 * Dependency Injection via property wrapper
+   * allows loosely coupled code
+   * enables independence from third party
+   * load dependencies on demand
 * Catalina 10.15 and above deployment
-* [Combine](https://developer.apple.com/documentation/combine) event processing
+   * [Combine](https://developer.apple.com/documentation/combine) event processing
 * [Alamofire](https://github.com/Alamofire/Alamofire) publisher for downloads
 * [Sparkle Updates](https://sparkle-project.org) to update app out of the AppStore
 
