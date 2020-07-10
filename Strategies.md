@@ -33,6 +33,26 @@ To be questioned, reviewed, experimented with alternatives
    * no risk of loosing access to sources
    * sources allow debug into the library code
 
+## Architecture
+* Non AppStore distribution
+   * due to dynamically installing unsigned code
+* Model-View-Controller-Service
+* Storyboard based autolayout
+* Protocol based Adapters for third party dependencies
+* Dependency Injection via property wrapper
+* Catalina 10.15 and above deployment
+* [Combine](https://developer.apple.com/documentation/combine) event processing
+* [Alamofire](https://github.com/Alamofire/Alamofire) publisher for downloads
+* [Sparkle Updates](https://sparkle-project.org) to update app out of the AppStore
+
+## Code Style
+* [Apple guidelines](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
+* [SwiftLint](https://github.com/realm/SwiftLint)
+   * autocorrect
+* Tested code
+   * [fail fast](https://www.martinfowler.com/ieeeSoftware/failFast.pdf)
+   * force unwrap optionals on a never failing paths
+
 ## Targets
    * Testable - framework for most of the code
       * no dependencies
@@ -43,6 +63,8 @@ To be questioned, reviewed, experimented with alternatives
       * no network access
    * App - code that could not go to Testable
       * third party dependent code
+      * contains app assets and resources
+      * storyboard based autolayout
    * AppSpecs - BDD style spec for App target
       * loads main bundle as test host
       * test app configuration, dependencies
