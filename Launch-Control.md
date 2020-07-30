@@ -9,6 +9,7 @@ We want to use `bootstrap` and `bootout` commands that properly report errors.
 * `launchctl error <error code>` - shows description of error
 * `launchctl bootstrap gui/<userid> <path to plist file>` - start the service
 * `launchctl bootout gui/<userid> <path to plist file>` - stop the service
+* `launchctl blame gui/<userid>/<service label>` - show current status
 
 userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
 
@@ -18,3 +19,10 @@ userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
 * 113: Could not find specified service - e.g. when stopping service that is not running
 * 3: No such process
 * 17: File exists - e.g. shows with stderr printing: `service already loaded`
+
+### Examples
+
+```
+launchctl blame gui/502/sparta_science.vernal_falls
+(not running)
+```
