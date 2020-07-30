@@ -4,6 +4,8 @@ Currently we use `load` and `unload` legacy commands. They always return 0 exit 
 
 We want to use `bootstrap` and `bootout` commands that properly report errors.
 
+See also GUI utility: https://www.soma-zone.com/LaunchControl/
+
 ### Commands
 
 * `launchctl error <error code>` - shows description of error
