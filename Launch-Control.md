@@ -28,6 +28,9 @@ userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
 launchctl blame gui/502/sparta_science.vernal_falls
 (not running)
 
+launchctl blame gui/502/sparta_science.vernal_falls
+speculative
+
 launchctl print gui/502/sparta_science.vernal_falls
 sparta_science.vernal_falls = {
 ```
