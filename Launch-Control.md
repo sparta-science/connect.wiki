@@ -10,6 +10,8 @@ We want to use `bootstrap` and `bootout` commands that properly report errors.
 * `launchctl bootstrap gui/<userid> <path to plist file>` - start the service
 * `launchctl bootout gui/<userid> <path to plist file>` - stop the service
 * `launchctl blame gui/<userid>/<service label>` - show current status
+* `launchctl print gui/<userid>/<service label>` - show complete configuration
+
 
 userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
 
@@ -25,4 +27,7 @@ userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
 ```
 launchctl blame gui/502/sparta_science.vernal_falls
 (not running)
+
+launchctl print gui/502/sparta_science.vernal_falls
+sparta_science.vernal_falls = {
 ```
