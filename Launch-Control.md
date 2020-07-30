@@ -9,7 +9,7 @@ We want to use `bootstrap` and `bootout` commands that properly report errors.
 * `launchctl error <error code>` - shows description of error
 * `launchctl bootstrap gui/<userid> <path to plist file>` - start the service
 * `launchctl bootout gui/<userid> <path to plist file>` - stop the service
-* `launchctl blame gui/<userid>/<service label>` - show current status
+* `launchctl blame gui/<userid>/<service label>` - shows why service was launched
 * `launchctl print gui/<userid>/<service label>` - show complete configuration
 
 
@@ -30,6 +30,9 @@ launchctl blame gui/502/sparta_science.vernal_falls
 
 launchctl blame gui/502/sparta_science.vernal_falls
 speculative
+
+launchctl blame gui/502/sparta_science.vernal_falls
+xpc event
 
 launchctl print gui/502/sparta_science.vernal_falls
 sparta_science.vernal_falls = {
