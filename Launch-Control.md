@@ -13,6 +13,7 @@ We want to use `bootstrap` and `bootout` commands that properly report errors.
 userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
 
 #### Common errors
+* 36: Operation now in progress - `bootout` success
 * 37: Operation already in progress - e.g. starting service that is already running
 * 113: Could not find specified service - e.g. when stopping service that is not running
 * 3: No such process
