@@ -1,4 +1,6 @@
 ## Developer Setup
+* For Sparta Employees, log into xcode account (⌘,) with Sparta Developer ID.
+* For non-Sparta Employees, set up your team-id in the local.xcconfig below
 
 ### Environment
 
