@@ -1,5 +1,5 @@
 [[Home]]
-## Developer
+### Developer
 * [[Setup]]
 * [[Strategies]]
 * [[Deflaking flaky tests]]
