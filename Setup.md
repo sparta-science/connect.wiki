@@ -15,3 +15,7 @@ Customize local environment:
 * credentials for testing on staging
 * URL where to submit metrics
 
+### Tools
+
+* https://direnv.net `brew install direnv`
+* https://bundler.io `bundle`
