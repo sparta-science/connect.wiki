@@ -20,9 +20,11 @@ userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
 #### Common errors
 * 36: Operation now in progress - `bootout` success, and sometimes exits with 0 when process is already stopped
 * 37: Operation already in progress - e.g. starting service that is already running
-* 113: Could not find specified service - e.g. when stopping service that is not running
 * 3: No such process - e.g. attempting to boot out when process is not running: `Boot-out failed: 3: No such process`
+
+##### Could no longer reproduce:
 * 17: File exists - e.g. shows with stderr printing: `service already loaded`
+* 113: Could not find specified service - e.g. when stopping service that is not running
 
 ### Examples
 
