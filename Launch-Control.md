@@ -21,6 +21,7 @@ userid can be found by `id -u` command in terminal or `getuid()` POSIX function.
 * 36: Operation now in progress - `bootout` success, and sometimes exits with 0 when process is already stopped
 * 37: Operation already in progress - e.g. starting service that is already running
 * 3: No such process - e.g. attempting to boot out when process is not running: `Boot-out failed: 3: No such process`
+* 5: Input/output error - attempting to bootstrap
 
 ##### Could no longer reproduce:
 * 17: File exists - e.g. shows with stderr printing: `service already loaded`
