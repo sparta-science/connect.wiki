@@ -19,3 +19,10 @@ Customize local environment:
 
 * https://direnv.net `brew install direnv`
 * https://bundler.io `bundle`
+
+## Self Hosted Action Runner Setup
+
+1. Setup account that will auto login
+2. Setup GitHub Actions runner
+3. [Start runner as a service](https://docs.github.com/en/actions/hosting-your-own-runners/configuring-the-self-hosted-runner-application-as-a-service)
+4. Edit .env and .path files for action runner
