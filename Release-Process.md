@@ -24,7 +24,9 @@
    * This will link the tag with the release
 
 ### Test Pre-Release and Promote it to Release
-   1. Manually Test
+   1. Manually Test the app
+      * Download the application from the release
+      * Do a scan
    2. Promoting Release will allow existing version to update
 
 ### Test Update using automated UI Tests
