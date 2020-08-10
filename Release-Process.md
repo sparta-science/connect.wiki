@@ -1,6 +1,3 @@
-## Manual process 
-### until we automate it to run on CI with tagged releases
-
 ### Prepare Pre-Release 
 1. Increment version numbers in Info.plist
    * `CFBundleShortVersionString` to `1.1` as it will be visible to users
