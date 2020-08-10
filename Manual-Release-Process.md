@@ -5,12 +5,12 @@
 1. Increment version numbers in Info.plist
    * `CFBundleShortVersionString` to `1.1` as it will be visible to users
    * `CFBundleVersion` to `1.1.13` as it will be checked by updater
-2. Build on local machine
-   * Compress into zip file
-   * Rename file with version, such as `SpartaConnect1.1.zip`
-3. Create GitHub Pre-Release
-   * Add release notes
-   * Upload zip archive
+3. Create a version tag
+   * e.g. v1.52.76, push with `git push --tags`
+   * wait for GitHub to create draft release
+   * verify release, it should have
+      * `archive.zip` with Debug symbols
+      * `SpartaConnect.zip` notarized release app
 4. Add release to the `appcast.xml`
    * Take current appcast from latest release.
    * add new `<item>`
