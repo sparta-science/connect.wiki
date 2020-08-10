@@ -16,11 +16,14 @@
    * add new `<item>`
    * add release notes
    * add `enclosure` tag
-     1. url to the new zip in Releases
+     1. new url to SpartaConnect.zip should match the same format as the previous url
      2. set `sparkle:shortVersionString="1.1"`
      3. set `sparkle:version="1.1.13"`
      4. set `length` to the zip file size
    * Upload updated `appcast.xml` to the Pre-Release
+   
+5. Publish draft as a pre-release
+   * This will link the tag with the release
 
 ### Test Pre-Release and Promote it to Release
    1. Manually Test
