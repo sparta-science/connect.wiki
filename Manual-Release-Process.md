@@ -17,6 +17,7 @@
    * add release notes
    * add `enclosure` tag
      1. new url to SpartaConnect.zip should match the same format as the previous url
+        * `url="https://github.com/sparta-science/connect/releases/download/v0.9.6/SpartaConnect.zip"`
      2. set `sparkle:shortVersionString="1.1"`
      3. set `sparkle:version="1.1.13"`
      4. set `length` to the zip file size
