@@ -20,8 +20,8 @@
         * `url="https://github.com/sparta-science/connect/releases/download/v0.9.6/SpartaConnect.zip"`
      2. set `sparkle:shortVersionString="0.9.6"`
      3. set `sparkle:version="0.9.6"`
-     4. set `length` to the zip file size
-   * Upload updated `appcast.xml` to the Pre-Release
+     4. set `length` to the zip file size (Total # of bytes)
+   * Upload updated `appcast.xml` to the Pre-Release by editing the release
    
 5. Publish draft as a pre-release
    * This will link the tag with the release
