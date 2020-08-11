@@ -8,6 +8,7 @@
    * verify release, it should have
       * `archive.zip` with Debug symbols
       * `SpartaConnect.zip` notarized release app
+      * **important** - link to the zip should be always the same: https://github.com/sparta-science/connect/releases/latest/download/SpartaConnect.zip
 4. Add release to the `appcast.xml`
    * Take current appcast from latest release.
    * add new `<item>`
