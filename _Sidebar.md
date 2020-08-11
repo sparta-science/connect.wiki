@@ -4,5 +4,5 @@
 * [[Strategies]]
 * [[Deflaking flaky tests]]
 * [[Launch Control]]
-* [[Manual Release Process]]
+* [[Release Process]]
 * [[Blog]]
