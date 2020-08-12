@@ -29,3 +29,11 @@ By setting `EXCLUDED_SOURCE_FILE_NAMES` for Release configuration to have `Debug
 [2]: https://github.com/sparta-science/connect/blob/ea26e49b63aa840af240d94755b50c85fe0a09ee/Testable/DebugFileServer.swift
 
 ### Debug only resources
+
+To include some resources in Debug only builds we can set
+`DEVELOPMENT_ASSET_PATHS = UnitSpecs`
+This way any resource within UnitSpecs folder will be excluded from Release.
+
+<img width="958" alt="Screen Shot 2020-08-11 at 9 35 05 PM" src="https://user-images.githubusercontent.com/59230/89975428-8d884580-dc1a-11ea-9e3e-2ac13ec7d354.png">
+
+In the above example `successful-response-invalid-tar.json` and `successful-response-valid-archive.json` are used for developer testing only.
