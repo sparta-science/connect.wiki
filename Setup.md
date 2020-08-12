@@ -1,6 +1,10 @@
 ## Developer Setup
-* For Sparta Employees, log into xcode account (⌘,) with Sparta Developer ID.
+* For Sparta Employees:
+   * log into xcode account (⌘,) with Sparta Developer ID.
+   * Import certificates from 1Password [Apple Developer ID Certificate][1]
 * For non-Sparta Employees, set up your team-id in the local.xcconfig below
+
+[1]: https://start.1password.com/open/i?a=OK5QGM6OR5E3HPW7RLEBXTPLGU&v=52ux64csoh3wzzgre5yye7ty2m&i=cf7xjmk765dmti6amxweuag2f4&h=sparta-science.1password.com
 
 ### Environment
 
