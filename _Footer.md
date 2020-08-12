@@ -1,0 +1,1 @@
+[Attach images to wiki pages](https://github.com/sparta-science/connect/issues/50)
