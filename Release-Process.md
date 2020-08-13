@@ -11,7 +11,6 @@
    * verify the attached `Assets` files, it should have
       * `archive.zip` with Debug symbols
       * `SpartaConnect.zip` notarized release app
-      * **important** - link to the zip should be always the same: https://github.com/sparta-science/connect/releases/latest/download/SpartaConnect.zip
 4. Add release to the `appcast.xml`
    * Download the current appcast from latest release.
    * add new `<item></item>` block by duplicating the lines from the previous version
@@ -30,6 +29,8 @@
    
 5. Publish draft as a pre-release
    * This will link the tag with the release
+
+6. **important** - link to the zip should be always the same: https://github.com/sparta-science/connect/releases/latest/download/SpartaConnect.zip
 
 ### Test Pre-Release and Promote it to Release
    1. Manually Test the app
