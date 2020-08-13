@@ -30,13 +30,13 @@
 5. Publish draft as a pre-release
    * This will link the tag with the release
 
-6. **important** - link to the zip should be always the same: https://github.com/sparta-science/connect/releases/latest/download/SpartaConnect.zip
-
 ### Test Pre-Release and Promote it to Release
    1. Manually Test the app
       * Download the application from the release
       * Do a scan
    2. Promoting Release will allow existing version to update
+
+   3. **IMPORTANT** - link to the latest release should be: `https://github.com/sparta-science/connect/releases/latest/download/SpartaConnect.zip`
 
 ### Test Update using automated UI Tests
 5. UpdateAppTest.swift
