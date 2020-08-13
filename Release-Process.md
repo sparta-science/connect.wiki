@@ -6,20 +6,26 @@
 3. Create a version tag
    * e.g. v1.52.76, push with `git push --tags`
    * wait for GitHub to create draft release
-   * verify release, it should have
+   * modify `Tag Version` (very first field) and change it to the version you are releasing
+   * publish the draft as a pre-release to link the tag to the release
+   * verify the attached `Assets` files, it should have
       * `archive.zip` with Debug symbols
       * `SpartaConnect.zip` notarized release app
       * **important** - link to the zip should be always the same: https://github.com/sparta-science/connect/releases/latest/download/SpartaConnect.zip
 4. Add release to the `appcast.xml`
-   * Take current appcast from latest release.
-   * add new `<item>`
-   * add release notes
-   * add `enclosure` tag
-     1. new url to SpartaConnect.zip should match the same format as the previous url
-        * `url="https://github.com/sparta-science/connect/releases/download/v0.9.6/SpartaConnect.zip"`
-     2. set `sparkle:shortVersionString="0.9.6"`
-     3. set `sparkle:version="0.9.6"`
-     4. set `length` to the zip file size (Total # of bytes)
+   * Download the current appcast from latest release.
+   * add new `<item></item>` block by duplicating the lines from the previous version
+      1. Update the version wherever it appears
+      2. set `sparkle:shortVersionString="0.9.6"`
+      3. set `sparkle:version="0.9.6"`
+      4. Update the `pubDate`, keeping formatting consistent
+      5. Add release notes
+         * Create a new title under `<h2>`
+         * add items to the `<ul>`
+      6. set `length` to the zip file size (Total # of bytes)
+         * download the zip file -> `Show in Finder` -> `Cmd + I` -> grab the value by `Size`
+      7. new url to SpartaConnect.zip should match the same format as the previous url
+         * `url="https://github.com/sparta-science/connect/releases/download/v0.9.6/SpartaConnect.zip"`
    * Upload updated `appcast.xml` to the Pre-Release by editing the release
    
 5. Publish draft as a pre-release
