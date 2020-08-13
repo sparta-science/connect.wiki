@@ -12,6 +12,10 @@ will record test results in `test-results` folder.
 
 will stop running successful tests if test run detected any rare test events.
 
+Metrics are collected in this [Google Spreadsheet][1]
+
+[1]:https://docs.google.com/spreadsheets/d/1_O2j2Ng1n5OEmTO8oK2q6Qd3-OYVJRkjsRUSu0Kv79I/edit?usp=sharing
+
 ## Most frequent causes
 
  * Unreliable Test API
