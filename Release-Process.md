@@ -2,6 +2,7 @@
 1. Increment version numbers in Info.plist
    * `CFBundleShortVersionString` to `1.1` as it will be visible to users
    * `CFBundleVersion` to `1.1.13` as it will be checked by updater
+2. Commit the changes to Info.plist
 3. Create a version tag
    * e.g. v1.52.76, push with `git push --tags`
    * wait for GitHub to create draft release
