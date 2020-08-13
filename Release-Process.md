@@ -5,7 +5,6 @@
 2. Commit the changes to Info.plist
 3. Create a version tag
    * e.g. v1.52.76, push with `git push --tags`
-   * wait for GitHub to create draft release
    * modify `Tag Version` (very first field) and change it to the version you are releasing
    * publish the draft as a pre-release to link the tag to the release
    * verify the attached `Assets` files, it should have
