@@ -10,7 +10,7 @@ To be questioned, reviewed, experimented with alternatives
 
 ### GitHub Actions
 
-* allow self hosted runs
+* allow self-hosted runs
 * community actions
 * secrets
 
@@ -30,22 +30,23 @@ To be questioned, reviewed, experimented with alternatives
 
 * stores local versions
    * fast to clone
-   * no risk of loosing access to sources
-   * sources allow debug into the library code
+   * no risk of losing access to sources
+   * sources allow debugging into the library code
 
 ## Architecture
-* Non AppStore distribution
+* Non-AppStore distribution
    * due to dynamically installing unsigned code
 * Model-View-Controller-Service
-   * most of code should go to Services
+   * most of the code should go to Services
 * Storyboard based autolayout
    * minimal view code
 * Protocol based Adapters for third party dependencies
    * test libraries setup
 * Dependency Injection via property wrapper
    * allows loosely coupled code
-   * enables independence from third party
+   * enables independence from the third party
    * load dependencies on demand
+   * wrap Apple singletons to swap for testing
 * Catalina 10.15 and above deployment
    * [Combine](https://developer.apple.com/documentation/combine) event processing
 * [Alamofire](https://github.com/Alamofire/Alamofire) publisher for downloads
