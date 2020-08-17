@@ -15,7 +15,6 @@
 [How to learn Swift, multiple ways with links](https://www.hackingwithswift.com/articles/2/how-to-learn-swift-programming-for-free)
 
 ## XCode shortcuts:
-## XCode shortcuts:
 * ⌘⇧+J -> Find file in project structure
 * ⌘⇧+K -> Clean
 * ⌘⇧+U -> Compile for tests
