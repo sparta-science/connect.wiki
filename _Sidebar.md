@@ -5,5 +5,5 @@
 * [[Deflaking flaky tests]]
 * [[Launch Control]]
 * [[Release Process]]
-* [[Learning Swift or Xcode]
+* [[Learning Swift or XCode]
 * [[Blog]]
