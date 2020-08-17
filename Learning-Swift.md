@@ -21,3 +21,4 @@
 * Cmd+u -> run tests in scheme
 * Cmd+Option+c -> Commit
 * Ctrl+Cmd+e -> rename
+* Ctrl+Option+Cmd -> Perform Action -> Test Again
