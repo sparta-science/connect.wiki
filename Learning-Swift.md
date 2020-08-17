@@ -15,10 +15,11 @@
 [How to learn Swift, multiple ways with links](https://www.hackingwithswift.com/articles/2/how-to-learn-swift-programming-for-free)
 
 ## XCode shortcuts:
-* Cmd+shift+j -> find file in project structure
-* Cmd+shift+k -> clean
-* Cmd+shift+u -> compile for tests
-* Cmd+u -> run tests in scheme
-* Cmd+Option+c -> Commit
-* Ctrl+Cmd+e -> rename
-* Ctrl+Option+Cmd -> Perform Action -> Test Again
+## XCode shortcuts:
+* ⌘⇧+J -> Find file in project structure
+* ⌘⇧+K -> Clean
+* ⌘⇧+U -> Compile for tests
+* ⌘+U -> Run tests in scheme
+* ⌘⌥+C -> Commit
+* ⌘^+E -> Rename
+* ⌘⌥^+G -> Perform Action -> Test Again
