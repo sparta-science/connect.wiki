@@ -7,7 +7,7 @@
 
 > The Cocoa frameworks often refer to a shared object or a shared instance. Take a look at these examples. URLSession and UserDefaults are both defined in the Foundation framework.
 
-### Shared Defaults Object
+### Shared URL Session
 
 ```
         URLSession.shared
@@ -22,7 +22,7 @@ See [URLSession.shared examples][1]
 
 The shared session could be used to load data from `file://` URL in tests.
 
-### Shared Defaults Object
+### Shared Defaults
 
 `UserDefaults.standard` is hard to use in tests as it loads states and even `UserDefaults()` loads the same state.
 
