@@ -18,6 +18,7 @@ Metrics are collected in this [Google Spreadsheet][1]
 
 ## Summary of rare test events
 
+
 | host                     | Latest Timestamp    | runs | first time open alert | had to retry launching |
 |--------------------------|---------------------|--------------------------------|------------------------------|-------------------------------|
 | deflaking-on-github      | 08/25/2020 23:49:02 |                            469 |                           18 |                             1 |
@@ -28,6 +29,20 @@ Metrics are collected in this [Google Spreadsheet][1]
 | self-hosted-test         | 08/24/2020 20:54:53 |                              8 |                            0 |                             0 |
 | Grand Total              | 08/25/2020 23:49:02 |                           1683 |                           18 |                             1 |
 
+Imported from the pivot table on hostname and event count. It shows that 
+
+1. There are only 2 rare events
+1. Most likely to happen on a slow virtual machine of Github runner.
+2. **first time open alert** happens about 4% chance
+3. **retry launching** happens about 0.2% chance
+
+https://github.com/sparta-science/connect/blob/4925fcb7e0b4bb2e9fd5fada99af17134ffe4c68/UITests/RareEventMonitor.swift#L9-L12
+```
+enum RareEvent: String, CaseIterable {
+    case firstTimeOpenAlert     // 4% chance on github runner, cause https://github.com/sparta-science/connect/issues/55
+    case hadToRetryLaunching    // 0.3% chance on self-hosted or github, cause https://github.com/sparta-science/connect/issues/17
+}
+```
 ## Most frequent causes
 
  * Unreliable Test API
