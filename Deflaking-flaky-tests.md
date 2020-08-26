@@ -33,8 +33,10 @@ Imported from the pivot table on hostname and event count. It shows that
 
 1. There are only 2 rare events
 1. Most likely to happen on a slow virtual machine of Github runner.
-2. **first time open alert** happens about 4% chance
-3. **retry launching** happens about 0.2% chance
+2. **first time open alert** has ~4% chance
+3. **retry launching** has ~0.2% chance
+
+Which is now reflected in the rare event enum:
 
 https://github.com/sparta-science/connect/blob/4925fcb7e0b4bb2e9fd5fada99af17134ffe4c68/UITests/RareEventMonitor.swift#L9-L12
 ```
