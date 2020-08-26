@@ -74,5 +74,6 @@ enum RareEvent: String, CaseIterable {
         * https://github.com/sparta-science/connect/issues/39
  * Download time
    * https://github.com/sparta-science/connect/issues/10
+   * https://github.com/sparta-science/connect/issues/67
  * Libraries behavior changes depending on environment
    * https://github.com/sparta-science/connect/issues/12
