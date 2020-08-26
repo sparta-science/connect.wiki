@@ -8,13 +8,17 @@ will record test results in `test-results` folder.
 
 ### Run until first rare test event
 
-`bin/dev/deflake-ui-tests.sh metrics`
+`bin/dev/deflake-ui-tests.sh events`
 
 will stop running successful tests if the test run detected any rare test events.
 
 Metrics are collected in this [Google Spreadsheet][1]
 
 [1]:https://docs.google.com/spreadsheets/d/1_O2j2Ng1n5OEmTO8oK2q6Qd3-OYVJRkjsRUSu0Kv79I/edit?usp=sharing
+
+### Measure frequency of rare test events
+
+Periodic test repeated runs CI report test metrics and detect flaky tests. See [deflaking-on-github](https://github.com/sparta-science/connect/actions?query=workflow%3Adeflaking-on-github)
 
 ## Summary of rare test events
 
