@@ -10,11 +10,23 @@ will record test results in `test-results` folder.
 
 `bin/dev/deflake-ui-tests.sh metrics`
 
-will stop running successful tests if test run detected any rare test events.
+will stop running successful tests if the test run detected any rare test events.
 
 Metrics are collected in this [Google Spreadsheet][1]
 
 [1]:https://docs.google.com/spreadsheets/d/1_O2j2Ng1n5OEmTO8oK2q6Qd3-OYVJRkjsRUSu0Kv79I/edit?usp=sharing
+
+## Summary of rare test events
+
+| host                     | Latest Timestamp    | runs | first time open alert | had to retry launching |
+|--------------------------|---------------------|--------------------------------|------------------------------|-------------------------------|
+| deflaking-on-github      | 08/25/2020 23:49:02 |                            469 |                           18 |                             1 |
+| deflaking-on-self-hosted | 08/25/2020 23:49:00 |                            737 |                            0 |                             0 |
+| on-github                | 08/24/2020 20:36:05 |                              6 |                            0 |                             0 |
+| paul-dev-machine         | 08/24/2020 11:15:10 |                            257 |                            0 |                             0 |
+| r2d2                     | 08/24/2020 09:14:14 |                            206 |                            0 |                             0 |
+| self-hosted-test         | 08/24/2020 20:54:53 |                              8 |                            0 |                             0 |
+| Grand Total              | 08/25/2020 23:49:02 |                           1683 |                           18 |                             1 |
 
 ## Most frequent causes
 
