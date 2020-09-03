@@ -10,7 +10,7 @@ See also GUI utility: https://www.soma-zone.com/LaunchControl/
 
 * `launchctl error <error code>` - shows description of error
 * `launchctl bootstrap gui/<userid> <path to plist file>` - start the service
-* `launchctl bootout gui/<userid> <path to plist file>` - stop the service
+* `launchctl bootout gui/<userid>/<service label>` - stop the service
 * `launchctl blame gui/<userid>/<service label>` - shows why service was launched
 * `launchctl print gui/<userid>/<service label>` - show complete configuration
 
