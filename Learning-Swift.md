@@ -9,6 +9,10 @@
 <img src=https://files.kerching.raywenderlich.com/heros/41650ada-df7b-4268-974e-145744f2ed61.png
 width=70>
 
+## Videos
+
+[Stanford University - CS193p](https://www.youtube.com/watch?v=jbtqIBpUG7g&list=PLpGHT1n4-mAtTj9oywMWoBx0dCGd51_yG&index=14) - Swift, SwiftUI, MVVM. Mostly iOS development
+
 ## Fun
 
 [Playgrounds app for Mac](https://apps.apple.com/us/app/swift-playgrounds/id1496833156?mt=12)
