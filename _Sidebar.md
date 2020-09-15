@@ -1,5 +1,6 @@
 [[Home]]
 ### Developer
+* [[Admin configuration]]
 * [[Setup]]
 * [[Strategies]]
 * [[Deflaking flaky tests]]
