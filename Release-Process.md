@@ -38,10 +38,6 @@
 
    3. **IMPORTANT** - link to the latest release should be: `https://github.com/sparta-science/connect/releases/latest/download/SpartaConnect.zip`
 
-### Test Update using automated UI Tests
-5. UpdateAppTest.swift
-   * change expected `Version 1.1 (1.1.13)`
-   * push changes to the GitHub
-6. Lower version in Info.plist
-   * so `testAutoUpgrade` can still pass by upgrade
-   * `CFBundleVersion` to `1.1.12` as it will be checked by updater
+### Test Update Manually
+   * Lower version in Info.plist
+   * Check for Updates should download newer version
