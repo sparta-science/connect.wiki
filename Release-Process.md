@@ -30,7 +30,7 @@
 5. Publish draft as a pre-release
    * This will link the tag with the release
 
-### Test Pre-Release and Promote it to Release
+### Test Pre-Release and ask Mark or Frank to Promote it to Release
    1. Manually Test the app
       * Download the application from the release
       * Do a scan
