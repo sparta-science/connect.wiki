@@ -14,7 +14,7 @@
 4. Add release to the `appcast.xml`
    * Download the current appcast from latest release.
    * add new `<item></item>` block by duplicating the lines from the previous version
-      1. Update the version wherever it appears
+      1. Update the version wherever it appears (url, sparkle versions, timestamp, title)
       2. set `sparkle:shortVersionString="0.9.6"`
       3. set `sparkle:version="0.9.6"`
       4. Update the `pubDate`, keeping formatting consistent
