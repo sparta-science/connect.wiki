@@ -14,6 +14,6 @@ To enable connection to the cloud:
 
 ### Setting custom server URL
 
-`defaults write com.spartascience.SpartaConnect "production url" https://aus.spartascience.com`
+`defaults write com.spartascience.SpartaConnect "production url" https://aus.spartascience.com.au`
 
 Please note, the UI of the app still shows the server as `home.spartascience.com`
